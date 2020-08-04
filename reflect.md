@@ -29,7 +29,7 @@ auto Meta() const
 }
 ```
 
-Meta的实际用途参考[序列化和反序列化](framework/serialize_and_deserialize)
+Meta的实际用途参考[序列化和反序列化](serialize_and_deserialize)
 
 # REG_ENUM
 REG_ENUM宏用于enum
